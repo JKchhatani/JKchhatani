@@ -26,24 +26,24 @@ Whether it's a fresh implementation or an existing instance that's slow, buggy o
  
 ### 🏗️ What I Build
  
-* ✦ **Custom Odoo Modules**: models, views, wizards, QWeb reports, OWL components & access rules
-* ✦ **End-to-End Implementations**: Sales, Purchase, Inventory, Manufacturing (MRP), Accounting, HR, CRM, POS & eCommerce
-* ✦ **Version Migrations**: code, data & custom module upgrades across Odoo v10 to v20, Community and Enterprise
-* ✦ **Integrations**: WooCommerce, Shopify, headless storefronts, payment gateways, shipping carriers & REST/XML-RPC/JSON-RPC APIs
-* ✦ **Industry ERPs**: logistics & freight forwarding, manufacturing with multi-level BOMs & subcontracting, retail, distribution and services
-* ✦ **Reports & Dashboards**: QWeb PDF reports, Excel exports, accounting reports & KPI dashboards
-* ✦ **Process Automation**: scheduled actions, server actions, automated workflows & data import pipelines
+✦ **Custom Odoo Modules**: models, views, wizards, QWeb reports, OWL components & access rules
+✦ **End-to-End Implementations**: Sales, Purchase, Inventory, Manufacturing (MRP), Accounting, HR, CRM, POS & eCommerce
+✦ **Version Migrations**: code, data & custom module upgrades across Odoo v10 to v20, Community and Enterprise
+✦ **Integrations**: WooCommerce, Shopify, headless storefronts, payment gateways, shipping carriers & REST/XML-RPC/JSON-RPC APIs
+✦ **Industry ERPs**: logistics & freight forwarding, manufacturing with multi-level BOMs & subcontracting, retail, distribution and services
+✦ **Reports & Dashboards**: QWeb PDF reports, Excel exports, accounting reports & KPI dashboards
+✦ **Process Automation**: scheduled actions, server actions, automated workflows & data import pipelines
  
 ### 🛠️ Odoo Rescue & Optimization
  
 A lot of my work is on Odoo instances that are already running:
  
-* ✦ Fixing broken customizations and tracebacks
-* ✦ Performance tuning for slow views, heavy computes and PostgreSQL queries
-* ✦ Cleaning up and refactoring legacy custom modules
-* ✦ Data migration and cleanup between versions or from other systems
-* ✦ Server setup, Odoo.sh / on-premise deployment, Nginx, SSL & backups
-* ✦ Multi-company, multi-currency and localization issues
+✦ Fixing broken customizations and tracebacks
+✦ Performance tuning for slow views, heavy computes and PostgreSQL queries
+✦ Cleaning up and refactoring legacy custom modules
+✦ Data migration and cleanup between versions or from other systems
+✦ Server setup, Odoo.sh / on-premise deployment, Nginx, SSL & backups
+✦ Multi-company, multi-currency and localization issues
  
 **Not every problem needs a rewrite.** I find the root cause first and make the smallest change that fixes it properly.
  
